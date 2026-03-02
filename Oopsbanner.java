@@ -1,16 +1,13 @@
-public class Oopsbanner {
+public class Oopsbanner  {
     public static void main(String[] args) {
-
-        String line1 = String.join(" ", "****", " ", "****", " ", "****", " ", " ****");
-        String line2 = String.join(" ", "*  *", " ", "*  *", " ", "*   *", " ", "*");
-        String line3 = String.join(" ", "*  *", " ", "*  *", " ", "****", " ", " ****");
-        String line4 = String.join(" ", "*  *", " ", "*  *", " ", "*", " ", "       *");
-        String line5 = String.join(" ", "****", " ", "****", " ", "*", " ", "    ****");
-
-        System.out.println(line1);
-        System.out.println(line2);
-        System.out.println(line3);
-        System.out.println(line4);
-        System.out.println(line5);
+        String[] banner = new String[5];
+        banner[0] = String.join("  ", "****", "\t", "****", "\t", "*****", "\t", "****");
+        banner[1] = String.join("  ", "*  *", "\t", "*  *", "\t", "*   *", "\t", "*");
+        banner[2] = String.join("  ", "*  *", "\t", "*  *", "\t", "*****", "\t", "****");
+        banner[3] = String.join("  ", "*  *", "\t", "*  *", "\t", "*    ", "\t", "   *");
+        banner[4] = String.join("  ", "****", "\t", "****", "\t", "*    ", "\t", "****");
+        for (int i = 0; i < banner.length; i++) {
+            System.out.println(banner[i]);
+        }
     }
 }
